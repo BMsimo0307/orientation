@@ -93,22 +93,30 @@ class EmbeddingService:
     ) -> list[dict[str, Any]]:
         """Semantic search for programs similar to query."""
         vector = self.embed_text(query)
-        # Use the older search API compatible with Qdrant v1.9 server
-        hits = self._client.search(
-            collection_name=settings.QDRANT_COLLECTION,
-            query_vector=vector,
-            limit=limit,
-            score_threshold=score_threshold,
-            with_payload=True,
-        )
-        return [
-            {
-                "program_id": hit.payload.get("program_id"),
-                "score": hit.score,
-                "payload": hit.payload,
-            }
-            for hit in hits
-        ]
+        # Use direct HTTP API since client version (1.20) doesn't match server (1.9)
+        import httpx
+        url = f"{settings.QDRANT_URL}/collections/{settings.QDRANT_COLLECTION}/points/search"
+        payload = {
+            "vector": vector,
+            "limit": limit,
+            "score_threshold": score_threshold,
+            "with_payload": True,
+        }
+        try:
+            resp = httpx.post(url, json=payload, timeout=30)
+            resp.raise_for_status()
+            data = resp.json()
+            return [
+                {
+                    "program_id": hit.get("payload", {}).get("program_id"),
+                    "score": hit.get("score", 0),
+                    "payload": hit.get("payload", {}),
+                }
+                for hit in data.get("result", [])
+            ]
+        except Exception as e:
+            logger.error(f"Vector search failed: {e}")
+            return []
 
     def delete_program(self, program_id: int) -> None:
         """Delete all vectors for a program."""
