@@ -1,9 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
+import { Link, usePathname, useRouter } from "@/i18n/navigation";
 import { useTranslations, useLocale } from "next-intl";
-import { usePathname, useRouter } from "@/i18n/navigation";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { cn } from "@/lib/utils";
@@ -26,9 +25,7 @@ export function NavBar() {
   ];
 
   const changeLocale = (newLocale: string) => {
-    const parts = pathname.split("/");
-    parts[1] = newLocale; // locale is always first segment
-    router.push(parts.join("/"));
+    router.replace(pathname, { locale: newLocale });
   };
 
   return (

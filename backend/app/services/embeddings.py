@@ -93,7 +93,6 @@ class EmbeddingService:
     ) -> list[dict[str, Any]]:
         """Semantic search for programs similar to query."""
         vector = self.embed_text(query)
-        # Use direct HTTP API since client version (1.20) doesn't match server (1.9)
         import httpx
         url = f"{settings.QDRANT_URL}/collections/{settings.QDRANT_COLLECTION}/points/search"
         payload = {

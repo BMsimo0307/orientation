@@ -52,7 +52,7 @@ services:
       PROJECT_NAME: "Orientation Universitaire"
       VERSION: "1.0.0"
       SECRET_KEY: ${SECRET_KEY:-orientation-secret-key-change-in-production}
-      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_API_KEY: AQ.Ab8RN6Jtzob4gV3KpMgaeODyggkj99vjm_Acl0s8I4XINe26uQ
       OPENAI_API_KEY: ${OPENAI_API_KEY:-}
       LLM_PROVIDER: ${LLM_PROVIDER:-gemini}
       LLM_MODEL: ${LLM_MODEL:-gemini-1.5-flash}

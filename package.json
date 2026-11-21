@@ -1,0 +1,23 @@
+{
+  "name": "orientation",
+  "version": "1.0.0",
+  "description": "Catalog of university programs (filières), a side-by-side comparator, and a RAG chatbot. Seed data covers institutions in Morocco and France. The interface is available in French (default), Arabic, and English.",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BMsimo0307/orientation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/BMsimo0307/orientation/issues"
+  },
+  "homepage": "https://github.com/BMsimo0307/orientation#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.6"
+  }
+}

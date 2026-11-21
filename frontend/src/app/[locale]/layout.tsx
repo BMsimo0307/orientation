@@ -1,4 +1,5 @@
 import { ReactNode } from "react";
+import type { Metadata } from "next";
 import { getMessages, unstable_setRequestLocale } from "next-intl/server";
 import { NextIntlClientProvider } from "next-intl";
 import { locales } from "@/i18n/config";
@@ -6,8 +7,31 @@ import { NavBar } from "@/components/layout/NavBar";
 import { Providers } from "../providers";
 import "../globals.css";
 
+const META: Record<string, { title: string; description: string }> = {
+  fr: {
+    title: "Assistant d'orientation",
+    description: "Assistant d'orientation pour étudiants : filières, programmes et conseils.",
+  },
+  ar: {
+    title: "مساعد التوجيه",
+    description: "مساعد التوجيه للطلبة: المسالك والبرامج والنصائح.",
+  },
+  en: {
+    title: "Orientation Assistant",
+    description: "Orientation assistant for students: programs, comparisons and guidance.",
+  },
+};
+
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
+}
+
+export async function generateMetadata({
+  params: { locale },
+}: {
+  params: { locale: string };
+}): Promise<Metadata> {
+  return META[locale] ?? META.fr;
 }
 
 export default async function LocaleLayout({

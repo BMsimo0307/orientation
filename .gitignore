@@ -24,3 +24,10 @@ npm-debug.log*
 # Docker volumes are named, but ignore any local data dumps
 postgres_data/
 qdrant_data/
+
+# Playwright
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
