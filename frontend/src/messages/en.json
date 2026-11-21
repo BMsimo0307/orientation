@@ -1,0 +1,278 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "retry": "Retry",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "search": "Search",
+    "filter": "Filter",
+    "clear": "Clear",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "submit": "Submit",
+    "close": "Close",
+    "open": "Open",
+    "yes": "Yes",
+    "no": "No",
+    "language": "Language",
+    "theme": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "nav": {
+    "home": "Home",
+    "programs": "Programs",
+    "compare": "Compare",
+    "chat": "Assistant",
+    "dashboard": "Dashboard",
+    "login": "Login",
+    "register": "Register",
+    "profile": "Profile",
+    "logout": "Logout",
+    "favorites": "Favorites"
+  },
+  "home": {
+    "hero_title": "Find your university path",
+    "hero_subtitle": "Structured program catalog, smart comparator, multilingual AI assistant. For students in Morocco and the Francophonie.",
+    "cta_search": "Explore programs",
+    "cta_chat": "Chat with assistant",
+    "stats_programs": "Programs listed",
+    "stats_institutions": "Institutions",
+    "stats_cities": "Cities",
+    "stats_countries": "Countries",
+    "features_title": "Why choose us?",
+    "features": [
+      {
+        "title": "Complete catalog",
+        "description": "Programs, admission criteria, career prospects, duration and institutions all in one place."
+      },
+      {
+        "title": "Side-by-side comparator",
+        "description": "Compare up to 5 programs simultaneously with personalized compatibility indicators."
+      },
+      {
+        "title": "RAG AI Assistant",
+        "description": "Ask questions in Arabic, French or English. Sourced answers, no hallucination."
+      },
+      {
+        "title": "Compatibility indicator",
+        "description": "Personalized score based on your profile (grades, interests, city, level) — indicative only."
+      }
+    ],
+    "testimonials_title": "Trusted by students",
+    "cta_register": "Create my free account"
+  },
+  "programs": {
+    "title": "Program Catalog",
+    "subtitle": "Filter, search and discover programs that match you",
+    "search_placeholder": "Search by name, domain, keyword...",
+    "filters": {
+      "domain": "Domain",
+      "level": "Level",
+      "city": "City",
+      "language": "Language",
+      "admission": "Admission type",
+      "all": "All"
+    },
+    "no_results": "No programs match your criteria",
+    "try_different": "Try broadening your filters or use text search",
+    "program_card": {
+      "duration": "Duration",
+      "years": "years",
+      "language": "Language",
+      "admission": "Admission",
+      "institution": "Institution",
+      "city": "City",
+      "compatibility": "Compatibility",
+      "add_favorite": "Add to favorites",
+      "remove_favorite": "Remove from favorites",
+      "compare": "Compare",
+      "details": "View details"
+    },
+    "admission_types": {
+      "sur_candidature": "Application-based",
+      "concours": "Competitive exam",
+      "parcours_choisi": "Choice-based"
+    },
+    "levels": {
+      "licence": "Bachelor",
+      "master": "Master",
+      "doctorat": "PhD",
+      "ingenieur": "Engineering",
+      "bts_dut": "BTS/DUT"
+    }
+  },
+  "program_detail": {
+    "back_to_list": "← Back to list",
+    "tabs": {
+      "overview": "Overview",
+      "admission": "Admission",
+      "career": "Career",
+      "details": "Details"
+    },
+    "overview": {
+      "description": "Description",
+      "skills": "Skills & interests",
+      "duration": "Duration",
+      "language": "Teaching language",
+      "level": "Level",
+      "degree": "Degree",
+      "tuition": "Tuition fees",
+      "website": "Website"
+    },
+    "admission": {
+      "type": "Admission type",
+      "criteria": "Admission criteria",
+      "requirements": "Recommended prerequisites"
+    },
+    "career": {
+      "prospects": "Career prospects",
+      "sectors": "Activity sectors",
+      "roles": "Target roles"
+    },
+    "compatibility": {
+      "title": "Your compatibility",
+      "score": "Score",
+      "level_high": "High",
+      "level_medium": "Medium",
+      "level_low": "Low",
+      "factors": "Evaluation factors",
+      "disclaimer": "⚠️ This indicator is indicative and does not guarantee admission. Consult official websites."
+    },
+    "actions": {
+      "favorite": "Add to favorites",
+      "unfavorite": "Remove from favorites",
+      "compare": "Add to comparator",
+      "chat": "Ask a question"
+    }
+  },
+  "compare": {
+    "title": "Program Comparator",
+    "subtitle": "Select up to 5 programs to compare side by side",
+    "add_program": "Add program",
+    "remove": "Remove",
+    "clear_all": "Clear all",
+    "empty": "No program selected",
+    "empty_hint": "Click \"Add program\" or use the \"Compare\" button on program cards",
+    "criteria": {
+      "name": "Name",
+      "institution": "Institution",
+      "city": "City",
+      "domain": "Domain",
+      "level": "Level",
+      "degree": "Degree",
+      "duration": "Duration (years)",
+      "language": "Language",
+      "admission": "Admission",
+      "tuition": "Tuition",
+      "compatibility": "Compatibility",
+      "description": "Description",
+      "career": "Career prospects",
+      "skills": "Skills",
+      "criteria": "Admission criteria"
+    },
+    "compatibility_levels": {
+      "high": "High",
+      "medium": "Medium",
+      "low": "Low"
+    }
+  },
+  "chat": {
+    "title": "Orientation Assistant",
+    "subtitle": "Ask questions in French, Arabic or English. Answers based on the official catalog.",
+    "placeholder": "E.g.: CS programs in Rabat? Career prospects of AI Master?",
+    "send": "Send",
+    "thinking": "Assistant thinking...",
+    "sources": "Sources",
+    "disclaimer": "⚠️ Answers based on our catalog. Always verify on official websites.",
+    "suggestions": [
+      "What CS programs are available in Rabat?",
+      "What are EMI admission criteria?",
+      "Compare AI Master and CS Engineering",
+      "Career prospects after Economics Bachelor?",
+      "Programs accessible with scientific baccalaureate?"
+    ],
+    "languages": {
+      "fr": "Français",
+      "ar": "العربية",
+      "en": "English"
+    }
+  },
+  "dashboard": {
+    "title": "My Dashboard",
+    "welcome": "Welcome, {name}!",
+    "profile": {
+      "title": "My Profile",
+      "current_program": "Current program",
+      "academic_level": "Academic level",
+      "interests": "Interests",
+      "city": "Preferred city",
+      "notes_gpa": "Grades / GPA",
+      "language": "Preferred language",
+      "edit": "Edit profile",
+      "save": "Save"
+    },
+    "favorites": {
+      "title": "My Favorites",
+      "empty": "No favorites yet",
+      "add_hint": "Add programs from the catalog"
+    },
+    "recommendations": {
+      "title": "Recommendations for you",
+      "empty": "Complete your profile for personalized recommendations",
+      "view_all": "View all"
+    },
+    "compatibility": {
+      "title": "Compatibility Indicator",
+      "high": "High",
+      "medium": "Medium",
+      "low": "Low"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Login",
+      "subtitle": "Access your personal space",
+      "email": "Email",
+      "password": "Password",
+      "remember": "Remember me",
+      "forgot": "Forgot password?",
+      "submit": "Login",
+      "no_account": "No account?",
+      "register": "Register"
+    },
+    "register": {
+      "title": "Register",
+      "subtitle": "Create your free account",
+      "full_name": "Full name",
+      "email": "Email",
+      "password": "Password",
+      "confirm_password": "Confirm password",
+      "submit": "Register",
+      "has_account": "Already have an account?",
+      "login": "Login",
+      "password_min": "At least 6 characters"
+    },
+    "profile": {
+      "title": "My Profile",
+      "save": "Save changes"
+    }
+  },
+  "footer": {
+    "description": "University orientation platform for Moroccan and Francophone students.",
+    "links": {
+      "about": "About",
+      "contact": "Contact",
+      "privacy": "Privacy",
+      "terms": "Terms of use"
+    },
+    "disclaimer": "Information is indicative. Always consult official institution websites.",
+    "copyright": "© {year} University Orientation. All rights reserved."
+  }
+}

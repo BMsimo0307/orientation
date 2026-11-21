@@ -1,0 +1,278 @@
+{
+  "common": {
+    "loading": "Chargement...",
+    "error": "Erreur",
+    "retry": "Réessayer",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "view": "Voir",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "clear": "Effacer",
+    "back": "Retour",
+    "next": "Suivant",
+    "previous": "Précédent",
+    "submit": "Valider",
+    "close": "Fermer",
+    "open": "Ouvrir",
+    "yes": "Oui",
+    "no": "Non",
+    "language": "Langue",
+    "theme": "Thème",
+    "light": "Clair",
+    "dark": "Sombre",
+    "system": "Système"
+  },
+  "nav": {
+    "home": "Accueil",
+    "programs": "Filières",
+    "compare": "Comparateur",
+    "chat": "Assistant",
+    "dashboard": "Tableau de bord",
+    "login": "Connexion",
+    "register": "Inscription",
+    "profile": "Profil",
+    "logout": "Déconnexion",
+    "favorites": "Favoris"
+  },
+  "home": {
+    "hero_title": "Trouvez votre voie universitaire",
+    "hero_subtitle": "Catalogue structuré de filières, comparateur intelligent, assistant IA multilingue. Pour étudiants du Maroc et de la francophonie.",
+    "cta_search": "Explorer les filières",
+    "cta_chat": "Discuter avec l'assistant",
+    "stats_programs": "Filières référencées",
+    "stats_institutions": "Établissements",
+    "stats_cities": "Villes",
+    "stats_countries": "Pays",
+    "features_title": "Pourquoi nous choisir ?",
+    "features": [
+      {
+        "title": "Catalogue complet",
+        "description": "Programmes, conditions d'admission, débouchés, durée et établissements réunis en un seul lieu."
+      },
+      {
+        "title": "Comparateur côte à côte",
+        "description": "Comparez jusqu'à 5 filières simultanément avec indicateurs de compatibilité personnalisés."
+      },
+      {
+        "title": "Assistant IA RAG",
+        "description": "Posez vos questions en arabe, français ou anglais. Réponses sourcées, sans hallucination."
+      },
+      {
+        "title": "Indicateur de compatibilité",
+        "description": "Score personnalisé basé sur votre profil (notes, intérêts, ville, niveau) — indicatif uniquement."
+      }
+    ],
+    "testimonials_title": "Ils nous font confiance",
+    "cta_register": "Créer mon compte gratuit"
+  },
+  "programs": {
+    "title": "Catalogue des filières",
+    "subtitle": "Filtrez, recherchez et découvrez les formations qui vous correspondent",
+    "search_placeholder": "Rechercher par nom, domaine, mot-clé...",
+    "filters": {
+      "domain": "Domaine",
+      "level": "Niveau",
+      "city": "Ville",
+      "language": "Langue",
+      "admission": "Type d'admission",
+      "all": "Tous"
+    },
+    "no_results": "Aucune filière ne correspond à vos critères",
+    "try_different": "Essayez d'élargir vos filtres ou utilisez la recherche textuelle",
+    "program_card": {
+      "duration": "Durée",
+      "years": "ans",
+      "language": "Langue",
+      "admission": "Admission",
+      "institution": "Établissement",
+      "city": "Ville",
+      "compatibility": "Compatibilité",
+      "add_favorite": "Ajouter aux favoris",
+      "remove_favorite": "Retirer des favoris",
+      "compare": "Comparer",
+      "details": "Voir détails"
+    },
+    "admission_types": {
+      "sur_candidature": "Sur candidature",
+      "concours": "Concours",
+      "parcours_choisi": "Parcours choisi"
+    },
+    "levels": {
+      "licence": "Licence",
+      "master": "Master",
+      "doctorat": "Doctorat",
+      "ingenieur": "Ingénieur",
+      "bts_dut": "BTS/DUT"
+    }
+  },
+  "program_detail": {
+    "back_to_list": "← Retour à la liste",
+    "tabs": {
+      "overview": "Présentation",
+      "admission": "Admission",
+      "career": "Débouchés",
+      "details": "Détails"
+    },
+    "overview": {
+      "description": "Description",
+      "skills": "Compétences & intérêts",
+      "duration": "Durée",
+      "language": "Langue d'enseignement",
+      "level": "Niveau",
+      "degree": "Diplôme",
+      "tuition": "Frais de scolarité",
+      "website": "Site web"
+    },
+    "admission": {
+      "type": "Type d'admission",
+      "criteria": "Critères d'admission",
+      "requirements": "Prérequis recommandés"
+    },
+    "career": {
+      "prospects": "Débouchés professionnels",
+      "sectors": "Secteurs d'activité",
+      "roles": "Métiers visés"
+    },
+    "compatibility": {
+      "title": "Votre compatibilité",
+      "score": "Score",
+      "level_high": "Élevée",
+      "level_medium": "Moyenne",
+      "level_low": "Faible",
+      "factors": "Facteurs d'évaluation",
+      "disclaimer": "⚠️ Cet indicateur est indicatif et ne garantit pas l'admission. Consultez les sites officiels."
+    },
+    "actions": {
+      "favorite": "Ajouter aux favoris",
+      "unfavorite": "Retirer des favoris",
+      "compare": "Ajouter au comparateur",
+      "chat": "Poser une question"
+    }
+  },
+  "compare": {
+    "title": "Comparateur de filières",
+    "subtitle": "Sélectionnez jusqu'à 5 filières pour les comparer côte à côte",
+    "add_program": "Ajouter une filière",
+    "remove": "Retirer",
+    "clear_all": "Tout effacer",
+    "empty": "Aucune filière sélectionnée",
+    "empty_hint": "Cliquez sur \"Ajouter une filière\" ou utilisez le bouton \"Comparer\" sur les fiches programmes",
+    "criteria": {
+      "name": "Nom",
+      "institution": "Établissement",
+      "city": "Ville",
+      "domain": "Domaine",
+      "level": "Niveau",
+      "degree": "Diplôme",
+      "duration": "Durée (ans)",
+      "language": "Langue",
+      "admission": "Admission",
+      "tuition": "Frais",
+      "compatibility": "Compatibilité",
+      "description": "Description",
+      "career": "Débouchés",
+      "skills": "Compétences",
+      "criteria": "Critères admission"
+    },
+    "compatibility_levels": {
+      "high": "Élevée",
+      "medium": "Moyenne",
+      "low": "Faible"
+    }
+  },
+  "chat": {
+    "title": "Assistant d'orientation",
+    "subtitle": "Posez vos questions en français, arabe ou anglais. Réponses basées sur le catalogue officiel.",
+    "placeholder": "Ex: Quelles filières en informatique à Rabat ? Quels sont les débouchés du Master IA ?",
+    "send": "Envoyer",
+    "thinking": "L'assistant réfléchit...",
+    "sources": "Sources",
+    "disclaimer": "⚠️ Les réponses sont basées sur notre catalogue. Vérifiez toujours sur les sites officiels.",
+    "suggestions": [
+      "Quelles sont les filières en informatique à Rabat ?",
+      "Quels sont les critères d'admission pour l'EMI ?",
+      "Comparez Master IA et Ingénieur Informatique",
+      "Quels débouchés après une licence économie ?",
+      "Filières accessibles avec un bac scientifique ?"
+    ],
+    "languages": {
+      "fr": "Français",
+      "ar": "العربية",
+      "en": "English"
+    }
+  },
+  "dashboard": {
+    "title": "Mon tableau de bord",
+    "welcome": "Bienvenue, {name} !",
+    "profile": {
+      "title": "Mon profil",
+      "current_program": "Filière actuelle",
+      "academic_level": "Niveau d'études",
+      "interests": "Centres d'intérêt",
+      "city": "Ville souhaitée",
+      "notes_gpa": "Notes / Moyenne",
+      "language": "Langue préférée",
+      "edit": "Modifier le profil",
+      "save": "Enregistrer"
+    },
+    "favorites": {
+      "title": "Mes favoris",
+      "empty": "Aucun favori pour l'instant",
+      "add_hint": "Ajoutez des filières depuis le catalogue"
+    },
+    "recommendations": {
+      "title": "Recommandations pour vous",
+      "empty": "Complétez votre profil pour obtenir des recommandations personnalisées",
+      "view_all": "Voir toutes"
+    },
+    "compatibility": {
+      "title": "Indicateur de compatibilité",
+      "high": "Élevée",
+      "medium": "Moyenne",
+      "low": "Faible"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Connexion",
+      "subtitle": "Accédez à votre espace personnel",
+      "email": "Email",
+      "password": "Mot de passe",
+      "remember": "Se souvenir de moi",
+      "forgot": "Mot de passe oublié ?",
+      "submit": "Se connecter",
+      "no_account": "Pas de compte ?",
+      "register": "S'inscrire"
+    },
+    "register": {
+      "title": "Inscription",
+      "subtitle": "Créez votre compte gratuitement",
+      "full_name": "Nom complet",
+      "email": "Email",
+      "password": "Mot de passe",
+      "confirm_password": "Confirmer le mot de passe",
+      "submit": "S'inscrire",
+      "has_account": "Déjà un compte ?",
+      "login": "Se connecter",
+      "password_min": "Au moins 6 caractères"
+    },
+    "profile": {
+      "title": "Mon profil",
+      "save": "Enregistrer les modifications"
+    }
+  },
+  "footer": {
+    "description": "Plateforme d'orientation universitaire pour étudiants marocains et francophones.",
+    "links": {
+      "about": "À propos",
+      "contact": "Contact",
+      "privacy": "Confidentialité",
+      "terms": "Conditions d'utilisation"
+    },
+    "disclaimer": "Les informations sont indicatives. Consultez toujours les sites officiels des établissements.",
+    "copyright": "© {year} Orientation Universitaire. Tous droits réservés."
+  }
+}
